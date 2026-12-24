@@ -1,4 +1,3 @@
-import { ArrowUpRightIcon as ArrowUpRight } from "@phosphor-icons/react/dist/csr/ArrowUpRight";
 import { GithubLogoIcon as GithubLogo } from "@phosphor-icons/react/dist/csr/GithubLogo";
 import { ListIcon as List } from "@phosphor-icons/react/dist/csr/List";
 import { XIcon as X } from "@phosphor-icons/react/dist/csr/X";
@@ -83,7 +82,6 @@ export default function SiteHeader() {
             className="inline-flex h-10 items-center gap-2 rounded-full bg-mist-100 px-5 text-sm font-semibold text-ink-950 hover:bg-signal-400 active:scale-[0.98]"
           >
             打开 Eliza
-            <ArrowUpRight size={16} weight="bold" />
           </a>
         </div>
 
@@ -128,7 +126,6 @@ export default function SiteHeader() {
               className="mt-8 inline-flex h-12 items-center justify-center gap-2 rounded-full bg-signal-400 px-6 font-semibold text-ink-950"
             >
               阅读文档
-              <ArrowUpRight size={17} weight="bold" />
             </a>
           </nav>
         </div>
